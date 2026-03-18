@@ -1,0 +1,99 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.koala {
+    position: relative;
+}
+
+.left-ear{
+    position: absolute;
+    width: 275px;
+    height: 275px;
+    top: -225px;
+    right: 75px;
+    border-radius: 100%;
+    background: #A6BECF;
+    border: 5px solid black;
+}
+
+.right-ear{
+    position: absolute;
+    width: 275px;
+    height: 275px;
+    top: -225px;
+    right: -250px;
+    border-radius: 100%;
+    background: #A6BECF;
+    border: 5px solid black;
+}
+
+.head {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    top: -150px;
+    right: -150px;
+    border-radius: 100%;
+    background: #A6BECF;
+    border: 5px solid black;
+}
+
+.left-eye {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 115px;
+    right: 200px;
+    border-radius: 100%;
+    background: white;
+    border: 5px solid black;
+}
+
+.right-eye {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 115px;
+    right: 85px;
+    border-radius: 100%;
+    background: white;
+    border: 5px solid black;
+}
+
+.pupil{
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        top: 40px;
+        right: 30px;
+        border-radius: 100%;
+        background: black;
+        z-index: 10;
+}
+
+.nose {
+    position: absolute;
+    width: 50px;
+    height: 75px;
+    top: 200px;
+    right: 173px;
+    background: black;
+    border-radius: 100%;
+}
+
+
+.mouth {
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    top: 275px;
+    right: 150px;
+    background: black;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
